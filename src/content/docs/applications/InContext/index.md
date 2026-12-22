@@ -10,4 +10,60 @@ sidebar:
   label: Overview
 ---
 
-Empty placeholder - just here to see how the nav shakes out.
+InContext combines information on your device with your current location to present the information you need without having to dig for it.  
+
+## Features
+
+| Feature           | Description                                                    | Helpful For |
+| ----------------- | -------------------------------------------------------------- | --------------------------------------------------- | 
+| Location Alerts   | Setup events to send notifications when arriving or departing. | Displaying a Gate Code when Arriving                |
+| List Based Alerts | Notify you when you have something to do nearby.               | Showing a Shopping List, only when items are on it. |
+
+## Versions
+
+All versions offer management of Items, Tags, Folders, Contexts, and Locations.  The versions differ on how off device services are accessed and some limits within the application.
+
+### Premium 
+
+Premium allows an unlimited number of alerts to be setup on Tags, Folders, or Independent Locaiton and enables the ability to enter an address (which requires network connectivity).
+
+Once addresses are setup as a location alert they *will function without network connectivity**.
+
+:::note[NeoAgi Premium]
+Premium Features in InContext are enabled by subscribing to [NeoAgi Premium](../../neoagi-premium) which unlocks premium features across all [NeoAgi Applications and Services](../getting-started).  Including [Kept](../kept/premium-features)!
+:::
+
+Your InContext data is stored security in the [Web Application](https://incontext.neoagi.com) and syncronized to all device(s) including across iOS and Android.  Backups are automatic and setup on a new device is as simple as logging in and selecting "transfer to device".
+
+### Free
+
+InContext operates in a free version using only the storage and location capabilities of the device.  This version does not require a login and only shares anymous usage data with us that cannot be tracked back to your device or location, which can be disabled in the settings at any time.
+
+It is important to remember:
+
+1. Data is saved to the device storage only.  No back ups are made and information cannot be accessed by the Web Application or from other devices.
+2. No external services are available.  This includes Geocoding addresses to coordinates the device uses to raise alerts.
+
+## Login Benefits
+
+Login is not necessary with InContext for the free version and is required before subscribing to Premium.  
+
+InContext does not offer any feature differences between free and premium at this time.
+
+## Limits
+
+| Feature         | Free Limit       | Premium Limit               |
+| --------------- | ---------------- | --------------------------- |
+| Location Alerts | 1                | Unlimited                   | 
+| Location Source | Current Location | Current Location or Address | 
+
+
+## Privacy 
+
+NeoAgi is a Privacy First company, if we don't feel we can protect you and your information we won't ship that feature.  Period.  
+
+InContext is no exception to this approach and we:
+
+* Never transmit your current location off of your device.  We cannot store your location as we never collect it.
+* Only use your personal data to contact you for important account information.  The app only knows your preferred name.
+* Encrypt locations stored on our systems so that only your account can retrieve them.  
