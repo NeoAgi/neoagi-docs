@@ -1,0 +1,47 @@
+---
+title: Set Up Location on a Tag
+description: Example of a platform tab strip. Steps differ between Web, iOS, and Android.
+---
+
+import { Tabs, TabItem, Aside } from "@astrojs/starlight/components";
+
+Setting a location on a tag, folder, or location is a fundimential part of how InContext raises events.  Setting an location on a tag differs slightly based on
+
+## Set the Location
+
+<Tabs syncKey="platform">
+  <TabItem label="Web">
+
+1. On the **New Folder/Tag** or **Edit Folder/Tag** Modal
+2. Enter a full Address in for the **Location** field
+3. Select **Save**.
+
+  ![Setup a Tagged Image on WebApp](./images/setup-a-tagged-location-web-1.png)
+
+Once saved the Address stored will be displayed under the Tag or Folder name.
+
+<Aside type="note" title="Premium Feature Only">
+  The Web App is only available for [NeoAgi Premium Subscribers](../../../neoagi-premium).
+</Aside>
+
+  </TabItem>
+  <TabItem label="iOS/Android">
+
+1. On the New Folder/Tag, or Edit Folder/Tag Page
+2. Tap the **Location Toggle**.
+3. (*Optional*) Add a Name for the Location
+4. Tap **Current** to use the current GPS location, or tap **Address** and enter the full address in the box below.
+5. (*Optional*) Toggle **Create Entry Alert** if this Folder/Tag should setup entry notifications.
+6. Tap **Create/Save**.
+
+![Setup a Tagged Image on iOS/Android](./images/setup-a-tagged-location-mobile-1.png)
+
+If iOS/Android asks, allow location access so InContext can alert you when you arrive.
+
+<Aside type="note" title="Premium Feature">
+  The process above works the same for all versions of the iOS/Android App but is limited to "Current Location" only for the Free version as Geocoding relies on the NeoAgi Services.  
+</Aside>
+
+  </TabItem>
+</Tabs>
+
